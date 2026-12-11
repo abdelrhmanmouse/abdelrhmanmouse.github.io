@@ -18,22 +18,26 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5f52'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fbfaf8' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<div class="lang lang-en" lang="en" dir="ltr">
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AH</span>Abdelrhman Hassan</a>
     <nav class="nav" aria-label="Sections">
       <a href="#work">Work</a>
-      <a href="#help">How I help</a>
+      <a href="#services">Services</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-small" href="mailto:abdelrhmanmuhamed780@gmail.com">Get in touch</a>
+    <div class="header-actions">
+      <a class="btn btn-small" href="mailto:abdelrhmanmuhamed780@gmail.com">Get in touch</a>
+      <button class="lang-switch" type="button" data-set-lang="ar" lang="ar" aria-label="Switch the page to Arabic">العربية</button>
+    </div>
   </div>
 </header>
 
@@ -44,7 +48,7 @@
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Cairo, Egypt<span class="sep-wrap"><span class="sep">/</span>Open to AI &amp; data roles</span></p>
       <h1>Abdelrhman<br>Hassan</h1>
       <p class="role">AI &amp; Data Analyst</p>
-      <p class="lead">I build machine learning systems and dashboards that turn messy data into decisions. Recent work covers computer vision for CCTV footage, an Arabic RAG assistant for technical support, and a multimodal interview assessment platform.</p>
+      <p class="lead">I build machine learning systems and dashboards that turn messy data into decisions. Recent work includes computer vision for CCTV footage, an Arabic support assistant that answers from company documents, and a tool that scores job interviews.</p>
       <div class="actions">
         <a class="btn" href="#work">View work</a>
         <a class="btn btn-ghost" href="https://github.com/abdelrhmanmouse" target="_blank" rel="noopener">GitHub</a>
@@ -54,6 +58,41 @@
     <div class="hero-photo">
       <img src="assets/profile.jpg" width="640" height="640" alt="Portrait of Abdelrhman Hassan">
     </div>
+  </section>
+
+  <section class="section wrap" id="services">
+    <div class="section-head">
+      <p class="kicker">What I can build for you</p>
+      <h2>Work I can take on</h2>
+      <p class="section-note">Specific jobs I can start on. The projects below are the ones I have already built and published.</p>
+    </div>
+    <div class="help-grid">
+      <div class="help-card">
+        <h3>A Power BI dashboard for sales and profit</h3>
+        <p>Sales, profit and returns in one report you can filter by month, product or region.</p>
+      </div>
+      <div class="help-card">
+        <h3>A clean Excel report from a messy export</h3>
+        <p>Exports cleaned, joined and checked, then summarised into a sheet someone can read.</p>
+      </div>
+      <div class="help-card">
+        <h3>A report that refreshes itself</h3>
+        <p>A script that pulls the data, cleans it and rebuilds the report on a schedule, so nobody copies columns by hand.</p>
+      </div>
+      <div class="help-card">
+        <h3>An assistant that answers from your documents</h3>
+        <p>A RAG assistant that answers support questions from your own files, in Arabic or English, and shows the source it used.</p>
+      </div>
+      <div class="help-card">
+        <h3>A model that predicts or classifies</h3>
+        <p>Machine learning on your data, with the evaluation and a short report on how it was built and what it does not do.</p>
+      </div>
+      <div class="help-card">
+        <h3>Image and video analysis</h3>
+        <p>Deep learning models that find objects or moments in images and video, and flag what needs a person to look.</p>
+      </div>
+    </div>
+    <p class="help-cta">Have a job like one of these? <a href="mailto:abdelrhmanmuhamed780@gmail.com?subject=Project%20enquiry">Tell me what you want to build or measure</a> and we can talk it through.</p>
   </section>
 
   <section class="stats" aria-label="At a glance">
@@ -72,8 +111,8 @@
     </div>
     <div class="about-grid">
       <div class="prose">
-        <p>I'm a computer science graduate based in Cairo. My work sits between AI engineering and analytics: training and evaluating models in PyTorch and scikit-learn, then building the reports that make the results readable to the people who act on them.</p>
-        <p>I finished a nine-month AI and data analysis diploma at DigiLians, run with the Egyptian Military Academy, in September 2026, and I'm looking for AI engineer, data analyst or BI roles in Cairo or remote. Most of what I've built is public on GitHub, so you can read the code rather than take my word for it.</p>
+        <p>I'm a computer science graduate based in Cairo. I work between AI engineering and analytics: I train and test models in PyTorch and scikit-learn, then build the reports that make the results clear to the people who use them.</p>
+        <p>I finished a nine-month AI and data analysis diploma at DigiLians, run with the Egyptian Military Academy, in September 2026. I'm looking for AI engineer, data analyst or BI roles in Cairo or remote. Most of my work is public on GitHub, so you can read the code.</p>
       </div>
       <dl class="facts">
         <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
@@ -256,29 +295,6 @@
     </div>
   </section>
 
-  <section class="section wrap" id="help">
-    <div class="section-head">
-      <p class="kicker">Working together</p>
-      <h2>How I can help</h2>
-      <p class="section-note">The projects above are the same kind of work I take on for other people.</p>
-    </div>
-    <div class="help-grid">
-      <div class="help-card">
-        <h3>Dashboards that answer a question</h3>
-        <p>Power BI or Excel reports built on your data: revenue and profit, operations, people. Built so someone can act on them.</p>
-      </div>
-      <div class="help-card">
-        <h3>Models on your data</h3>
-        <p>Classification and prediction work, with the evaluation and a short report on how the model was built and what it does not do.</p>
-      </div>
-      <div class="help-card">
-        <h3>Arabic-first assistants</h3>
-        <p>Support assistants that answer from your own documents, in Arabic or English, and show the source they used.</p>
-      </div>
-    </div>
-    <p class="help-cta">Have something like this in mind? <a href="mailto:abdelrhmanmuhamed780@gmail.com?subject=Project%20enquiry">Tell me what you are trying to build or measure</a> and we can talk it through.</p>
-  </section>
-
   <section class="section wrap" id="skills">
     <div class="section-head">
       <p class="kicker">Toolkit</p>
@@ -385,6 +401,377 @@
     <p>Built with plain HTML and CSS, hosted on GitHub Pages. <a href="https://github.com/abdelrhmanmouse/abdelrhmanmouse.github.io" target="_blank" rel="noopener">Source</a> &middot; Updated December 2026</p>
   </div>
 </footer>
+</div>
+
+<div class="lang lang-ar" lang="ar" dir="rtl" hidden>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#ar-top"><span class="monogram" aria-hidden="true">AH</span>عبدالرحمن حسن</a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#ar-work">الأعمال</a>
+      <a href="#ar-services">الخدمات</a>
+      <a href="#ar-skills">المهارات</a>
+      <a href="#ar-experience">الخبرة</a>
+      <a href="#ar-contact">تواصل</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-small" href="mailto:abdelrhmanmuhamed780@gmail.com">تواصل معي</a>
+      <button class="lang-switch" type="button" data-set-lang="en" lang="en" aria-label="Switch the page to English">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="ar-top">
+
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>القاهرة، مصر<span class="sep-wrap"><span class="sep">/</span>متاح لوظائف الذكاء الاصطناعي وتحليل البيانات</span></p>
+      <h1>عبدالرحمن<br>حسن</h1>
+      <p class="role">محلل بيانات وذكاء اصطناعي</p>
+      <p class="lead">أبني أنظمة تعلّم آلي ولوحات معلومات تحوّل البيانات غير المرتبة إلى قرارات. من أحدث أعمالي: رؤية حاسوبية لتسجيلات الكاميرات، ومساعد عربي يجيب من مستندات الشركة، وأداة لتقييم المقابلات.</p>
+      <div class="actions">
+        <a class="btn" href="#ar-work">شاهد الأعمال</a>
+        <a class="btn btn-ghost" href="https://github.com/abdelrhmanmouse" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdelrhman-mouse" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/profile.jpg" width="640" height="640" alt="صورة عبدالرحمن حسن">
+    </div>
+  </section>
+
+  <section class="section wrap" id="ar-services">
+    <div class="section-head">
+      <p class="kicker">ما يمكنني بناءه لك</p>
+      <h2>أعمال أستطيع تنفيذها</h2>
+      <p class="section-note">أعمال محددة أستطيع البدء بها. المشاريع أدناه هي التي بنيتها ونشرتها بالفعل.</p>
+    </div>
+    <div class="help-grid">
+      <div class="help-card">
+        <h3>لوحة Power BI للمبيعات والأرباح</h3>
+        <p>المبيعات والأرباح والمرتجعات في تقرير واحد، مع تصفية حسب الشهر أو المنتج أو المنطقة.</p>
+      </div>
+      <div class="help-card">
+        <h3>تقرير Excel نظيف من ملف غير مرتب</h3>
+        <p>تنظيف الملفات ودمجها ومراجعتها، ثم تلخيصها في ورقة يقرأها أي شخص.</p>
+      </div>
+      <div class="help-card">
+        <h3>تقرير يحدّث نفسه</h3>
+        <p>سكربت يسحب البيانات وينظّفها ويعيد بناء التقرير في موعد محدد، بدون نسخ ولصق يدوي.</p>
+      </div>
+      <div class="help-card">
+        <h3>مساعد يجيب من مستنداتك</h3>
+        <p>مساعد RAG يجيب عن أسئلة الدعم من ملفاتك، بالعربية أو الإنجليزية، ويعرض المصدر الذي استخدمه.</p>
+      </div>
+      <div class="help-card">
+        <h3>نموذج يتوقع أو يصنّف</h3>
+        <p>تعلّم آلة على بياناتك، مع التقييم وتقرير مختصر عن كيفية بنائه وما لا يستطيع فعله.</p>
+      </div>
+      <div class="help-card">
+        <h3>تحليل الصور والفيديو</h3>
+        <p>نماذج تعلّم عميق تجد الأشياء أو اللحظات في الصور والفيديو وتنبّه لما يحتاج مراجعة بشرية.</p>
+      </div>
+    </div>
+    <p class="help-cta">عندك عمل مثل هذه؟ <a href="mailto:abdelrhmanmuhamed780@gmail.com?subject=Project%20enquiry">احكي لي ما تريد بناءه أو قياسه</a> ونناقشه سويًا.</p>
+  </section>
+
+  <section class="stats" aria-label="لمحة سريعة">
+    <div class="wrap stats-inner">
+      <div class="stat"><span class="num">١١</span><span class="label">مشروع على GitHub</span></div>
+      <div class="stat"><span class="num">٢</span><span class="label">عرض تجريبي مباشر</span></div>
+      <div class="stat"><span class="num">٥</span><span class="label">شهادات</span></div>
+      <div class="stat"><span class="num">٩ أشهر</span><span class="label">دبلومة ذكاء اصطناعي وتحليل بيانات</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="ar-about">
+    <div class="section-head">
+      <p class="kicker">نبذة</p>
+      <h2>هندسة ذكاء اصطناعي بعقلية محلل بيانات</h2>
+    </div>
+    <div class="about-grid">
+      <div class="prose">
+        <p>خريج علوم حاسب من القاهرة. أعمل بين هندسة الذكاء الاصطناعي والتحليل: أدرّب النماذج وأقيّمها بـ PyTorch وscikit-learn، ثم أبني التقارير التي تجعل النتائج واضحة لمن يستخدمها.</p>
+        <p>أنهيت دبلومة مدتها تسعة أشهر في الذكاء الاصطناعي وتحليل البيانات في DigiLians، بالتعاون مع الأكاديمية العسكرية المصرية، في سبتمبر ٢٠٢٦. أبحث عن عمل في هندسة الذكاء الاصطناعي أو تحليل البيانات أو ذكاء الأعمال، في القاهرة أو عن بُعد. معظم أعمالي منشورة على GitHub، فيمكنك قراءة الكود.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>مكان الإقامة</dt><dd>القاهرة، مصر</dd></div>
+        <div><dt>التخصص</dt><dd>هندسة الذكاء الاصطناعي، تحليل البيانات، ذكاء الأعمال</dd></div>
+        <div><dt>الإتاحة</dt><dd>متاح للعمل بدوام كامل</dd></div>
+        <div><dt>اللغات</dt><dd>العربية، الإنجليزية</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section wrap" id="ar-work">
+    <div class="section-head">
+      <p class="kicker">أعمال مختارة</p>
+      <h2>المشاريع</h2>
+      <p class="section-note">أحد عشر مشروعًا عامًا. كل مشروع يوضح ما يفعله لمن يستخدمه، والكود أو العرض التجريبي على بُعد نقرة.</p>
+    </div>
+
+    <h3 class="group-title">الذكاء الاصطناعي وتعلّم الآلة</h3>
+    <div class="cards">
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/scvd.jpg" width="1000" height="625" alt="لقطة من لوحة SCVD أثناء التشغيل" loading="lazy">
+          <span class="thumb-label">لقطة من التطبيق المباشر</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">مراقبة الفيديو</p>
+          <h4>SCVD Violence Intelligence Dashboard</h4>
+          <p>تشغّله على تسجيل كاميرا فيحدد اللحظات التي تحتاج انتباه شخص، ويعلّمها على خط زمني، ويحفظ المقطع، ويكتب تقريرًا مختصرًا.</p>
+          <ul class="chips"><li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>Streamlit</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/SCVD-Violence-Detection" target="_blank" rel="noopener">الكود</a><a class="live" href="https://scvd-violence-detection-m9rb8lphpu2lpth3p97xqr.streamlit.app/" target="_blank" rel="noopener">جرّب العرض</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/hikassist.jpg" width="1000" height="625" alt="لقطة من مساعد HikAssist أثناء التشغيل" loading="lazy">
+          <span class="thumb-label">لقطة من التطبيق المباشر</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">مساعد دعم بالعربية</p>
+          <h4>HikAssist, Arabic RAG assistant</h4>
+          <p>يجيب عن أسئلة الدعم الفني بالعربية والعامية المصرية من مستنداتك، ويعرض المصدر الذي استخدمه بدل التخمين.</p>
+          <ul class="chips"><li>Python</li><li>BM25</li><li>ChromaDB</li><li>Streamlit</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/simple-rag-lab" target="_blank" rel="noopener">الكود</a><a class="live" href="https://simple-rag-lab-ojndyxhf7bgrvhmuuw3huu.streamlit.app" target="_blank" rel="noopener">جرّب العرض</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-interviewiq.svg" width="1000" height="625" alt="رسم يوضح كيف يعمل InterviewIQ" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">التوظيف والتقييم</p>
+          <h4>InterviewIQ</h4>
+          <p>يجري مقابلة تجريبية ويجمع تقييم الإجابات والصوت والحضور في تقرير واحد، ليعرف المتقدم أو المراجع أين يمكن التحسن.</p>
+          <ul class="chips"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Docker</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/interviewiq" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-impersonaguard.svg" width="1000" height="625" alt="رسم يوضح كيف يفحص ImpersonaGuard البريد والنطاقات والروابط" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">كشف التصيّد</p>
+          <h4>ImpersonaGuard BLUE Engine</h4>
+          <p>يفحص رسائل البريد والنطاقات والروابط بحثًا عن علامات التصيّد والانتحال قبل أن تصل إلى المستخدم، عبر خدمات صغيرة تعيد إشارة خطر مع السبب.</p>
+          <ul class="chips"><li>Python</li><li>FastAPI</li><li>scikit-learn</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/ImpersonaGuard-BLUE-Engine" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-body-performance.svg" width="1000" height="625" alt="رسم يوضح كيف يحوّل النموذج القياسات إلى تصنيف" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">نموذج تنبؤي</p>
+          <h4>Body Performance Prediction</h4>
+          <p>يحوّل قياسات اللياقة إلى تصنيف متوقع للأداء، مع التحليل والتقرير المكتوب والعرض الذي يشرح كيف بُني النموذج.</p>
+          <ul class="chips"><li>pandas</li><li>scikit-learn</li><li>Matplotlib</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/body-performance-prediction" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group-title">البيانات وذكاء الأعمال</h3>
+    <div class="cards">
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ecommerce-analysis.jpg" width="1000" height="625" alt="لقطة من تقرير المبيعات" loading="lazy">
+          <span class="thumb-label">لقطة من لوحة المعلومات</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">تقارير المبيعات</p>
+          <h4>E-Commerce Data Analysis</h4>
+          <p>تقرير Power BI من ثلاث صفحات يوضح من أين تأتي الإيرادات، ومن يشتري، ومتى، وما يعود كمرتجعات.</p>
+          <ul class="chips"><li>Power BI</li><li>Power Query</li><li>DAX</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/ecommerce-data-analysis" target="_blank" rel="noopener">الكود والصور</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/sales-performance-excel.jpg" width="1000" height="625" alt="لقطة من لوحة أداء المبيعات" loading="lazy">
+          <span class="thumb-label">لقطة من لوحة المعلومات</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">تحليل الأرباح</p>
+          <h4>Sales Performance Dashboard</h4>
+          <p>ثلاث صفحات Excel مترابطة تعرض المبيعات والأرباح والهامش، وتشير إلى الفئات الفرعية التي تخسر بهدوء.</p>
+          <ul class="chips"><li>Excel</li><li>PivotTables</li><li>Slicers</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/Excel-Sales-Performance-Dashboard" target="_blank" rel="noopener">الكود والصور</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/excel-sales-dashboard.jpg" width="1000" height="625" alt="لقطة من لوحة المبيعات في Excel" loading="lazy">
+          <span class="thumb-label">لقطة من لوحة المعلومات</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">تقارير الطلبات</p>
+          <h4>Excel Sales Dashboard</h4>
+          <p>لوحة Excel من صفحة واحدة للطلبات والأرباح وأداء الشحن، مع اتجاهات ربع سنوية وخريطة للمبيعات.</p>
+          <ul class="chips"><li>Excel</li><li>PivotCharts</li><li>Maps</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/excel-sales-dashboard" target="_blank" rel="noopener">الكود والصور</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-hr-analytics.svg" width="1000" height="625" alt="رسم يوضح لوحة تحليلات الموظفين" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">تقارير الموظفين</p>
+          <h4>HR Analytics Dashboard</h4>
+          <p>عدد الموظفين والرواتب والمكافآت وتوزيع النوع واتجاه التوظيف لـ 185 موظفًا في خمس دول في عرض واحد، مع تصفية حسب الدولة والنوع.</p>
+          <ul class="chips"><li>Excel</li><li>PivotTables</li><li>Timeline</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/excel-dashboard" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-sales-powerbi.svg" width="1000" height="625" alt="رسم يوضح لوحة المبيعات بثلاثة عروض" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">الأداء والتكلفة</p>
+          <h4>Sales Dashboard</h4>
+          <p>نموذج Power BI يعرض أداء المبيعات إلى جانب عرضي المخاطر والتكلفة، فيمكن قراءة الأرقام نفسها من ثلاث زوايا.</p>
+          <ul class="chips"><li>Power BI</li><li>DAX</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/sales-dashboard" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/projects/ar-sql-database.svg" width="1000" height="625" alt="رسم يوضح هيكل قاعدة بيانات المتجر" loading="lazy">
+          <span class="thumb-label">رسم توضيحي</span>
+        </div>
+        <div class="card-body">
+          <p class="tag">نمذجة البيانات</p>
+          <h4>E-Commerce SQL Database</h4>
+          <p>هيكل قاعدة بيانات لمتجر إلكتروني يشمل العملاء والطلبات والمدفوعات والشحنات والمرتجعات، مع بيانات تجريبية واستعلامات التقارير.</p>
+          <ul class="chips"><li>T-SQL</li><li>SQL Server</li></ul>
+          <p class="links"><a href="https://github.com/abdelrhmanmouse/ecommerce-sql-database" target="_blank" rel="noopener">الكود</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="section wrap" id="ar-skills">
+    <div class="section-head">
+      <p class="kicker">الأدوات</p>
+      <h2>المهارات</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-group">
+        <h3>البيانات وذكاء الأعمال</h3>
+        <ul class="chips"><li>Excel</li><li>SQL</li><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Pandas</li><li>NumPy</li><li>EDA</li><li>تنظيف البيانات</li><li>لوحات المعلومات</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>تعلّم الآلة والذكاء الاصطناعي</h3>
+        <ul class="chips"><li>scikit-learn</li><li>PyTorch</li><li>TensorFlow</li><li>OpenCV</li><li>YOLO</li><li>LSTM</li><li>دمج الوسائط</li><li>RAG</li><li>BM25</li><li>Embeddings</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>الأدوات والخدمات الخلفية</h3>
+        <ul class="chips"><li>FastAPI</li><li>SQL Server</li><li>Streamlit</li><li>ChromaDB</li><li>Matplotlib</li><li>Seaborn</li><li>Git</li><li>Jupyter</li><li>Docker</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="ar-experience">
+    <div class="section-head">
+      <p class="kicker">الخلفية</p>
+      <h2>الخبرة والتعليم</h2>
+    </div>
+    <ol class="timeline">
+      <li><p class="when">ديسمبر ٢٠٢٥ – سبتمبر ٢٠٢٦</p><div class="what"><h3>متدرّب ذكاء اصطناعي وتحليل بيانات</h3><p class="org">DigiLians، الأكاديمية العسكرية المصرية · دبلومة تسعة أشهر</p><p>عمل تطبيقي في تحليل البيانات وتعلّم الآلة والتعلّم العميق ومعالجة اللغة والرؤية الحاسوبية.</p></div></li>
+      <li><p class="when">مايو – يونيو ٢٠٢٦</p><div class="what"><h3>متدرّب ذكاء اصطناعي وتعلّم آلة، فريق BLUE</h3><p class="org">Digital Fortress</p><p>عملت على أجزاء الذكاء الاصطناعي وتعلّم الآلة في مشروع ImpersonaGuard BLUE Engine للكشف عن التصيّد والانتحال: مراجعة البيانات، ومتطلبات المعالجة، ومقاييس التقييم، ومسارات الاستدلال، ومتطلبات التكامل مع بقية الفريق.</p></div></li>
+      <li><p class="when">يناير ٢٠٢٤ – مايو ٢٠٢٥</p><div class="what"><h3>متدرّب محلل بيانات</h3><p class="org">3Dvision</p><p>تحليل بيانات وعمل على الذكاء الاصطناعي في مشاريع داخلية.</p></div></li>
+      <li><p class="when">٢٠١٩ – ٢٠٢٣</p><div class="what"><h3>بكالوريوس علوم الحاسب</h3><p class="org">المعهد العالي للعلوم الإدارية والحاسب الآلي بالعبور، الشرقية</p><p>مشروع التخرج: InterviewIQ، منصة تقييم المقابلات متعددة الوسائط.</p></div></li>
+    </ol>
+
+    <div class="two-col">
+      <div>
+        <h3 class="list-title">الشهادات</h3>
+        <ul class="plain-list">
+          <li><span>Microsoft Certified: Power BI Data Analyst Associate</span><span class="meta">Microsoft، ٢٠٢٦</span></li>
+          <li><span>Microsoft Certified: Azure Data Fundamentals</span><span class="meta">Microsoft</span></li>
+          <li><span>IBM AI Engineering</span><span class="meta">IBM / Coursera</span></li>
+          <li><span>Artificial Intelligence Engineer 2</span><span class="meta">Coursera</span></li>
+          <li><span>Google Data Analytics</span><span class="meta">Google / Coursera</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="list-title">الجوائز واللغات</h3>
+        <ul class="plain-list">
+          <li><span>جائزة الطالب المتميز، قسم علوم الحاسب</span><span class="meta">المعهد العالي بالعبور، ٢٠٢٢</span></li>
+          <li><span>أفضل عرض مشروع، دبلومة الذكاء الاصطناعي وتحليل البيانات</span><span class="meta">الكلية الفنية العسكرية وDigiLians، ٢٠٢٦</span></li>
+          <li><span>العربية</span><span class="meta">اللغة الأم</span></li>
+          <li><span>الإنجليزية</span><span class="meta">متقدم</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="ar-contact">
+    <div class="wrap contact-inner">
+      <p class="kicker">تواصل</p>
+      <h2>عندك مشروع أو وظيفة؟</h2>
+      <p>أعمل في هندسة الذكاء الاصطناعي وتحليل البيانات وذكاء الأعمال، في القاهرة أو عن بُعد. البريد الإلكتروني أسرع طريقة للتواصل.</p>
+      <div class="actions actions-center">
+        <a class="btn btn-light" href="mailto:abdelrhmanmuhamed780@gmail.com">abdelrhmanmuhamed780@gmail.com</a>
+        <a class="btn btn-ghost-light" href="https://www.linkedin.com/in/abdelrhman-mouse" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost-light" href="https://github.com/abdelrhmanmouse" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© ٢٠٢٦ عبدالرحمن حسن</p>
+    <p>مبني بـ HTML وCSS، ومستضاف على GitHub Pages.</p>
+    <p><a href="https://github.com/abdelrhmanmouse/abdelrhmanmouse.github.io" target="_blank" rel="noopener">المصدر</a> · آخر تحديث ديسمبر ٢٠٢٦</p>
+  </div>
+</footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function setLang(lang) {
+    var isAr = lang === "ar";
+    var en = document.querySelector(".lang-en");
+    var ar = document.querySelector(".lang-ar");
+    if (!en || !ar) return;
+    en.hidden = isAr;
+    ar.hidden = !isAr;
+    root.lang = isAr ? "ar" : "en";
+    root.dir = isAr ? "rtl" : "ltr";
+    document.title = isAr
+      ? "عبدالرحمن حسن | محلل بيانات وذكاء اصطناعي"
+      : "Abdelrhman Hassan | AI & Data Analyst";
+    try { localStorage.setItem("portfolio-lang", lang); } catch (e) {}
+  }
+  document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+    btn.addEventListener("click", function () { setLang(btn.getAttribute("data-set-lang")); });
+  });
+  var wanted = null;
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "ar" || q === "en") wanted = q;
+    if (!wanted) wanted = localStorage.getItem("portfolio-lang");
+  } catch (e) {}
+  setLang(wanted === "ar" ? "ar" : "en");
+})();
+</script>
 
 </body>
 </html>

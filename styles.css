@@ -578,3 +578,52 @@ h2 {
   body { background: #fff; }
   .card { break-inside: avoid; }
 }
+/* ===== bilingual additions ===== */
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.lang-switch {
+  font: inherit; font-size: 13px; font-weight: 500; line-height: 1;
+  padding: 9px 14px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--ink-soft);
+  border: 1px solid var(--line-strong);
+}
+.lang-switch:hover { color: var(--accent); border-color: var(--accent); }
+.lang-ar { font-family: "IBM Plex Sans Arabic", "Inter", ui-sans-serif, system-ui, sans-serif; }
+.lang-ar h1, .lang-ar h2, .lang-ar h3, .lang-ar h4, .lang-ar .num, .lang-ar .brand {
+  font-family: "IBM Plex Sans Arabic", "Inter", sans-serif; letter-spacing: 0;
+}
+.lang-ar h1 { font-weight: 600; line-height: 1.25; }
+.lang-ar .eyebrow, .lang-ar .kicker, .lang-ar .tag, .lang-ar .thumb-label, .lang-ar .role { letter-spacing: 0; }
+.lang-ar .section-note, .lang-ar .lead { line-height: 1.85; }
+.lang-ar .help-grid { direction: rtl; }
+/* six service cards: three across on desktop, two on a tablet, one on a phone */
+@media (min-width: 900px) { .help-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 640px) and (max-width: 899px) { .help-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 639px) { .help-grid { grid-template-columns: 1fr; gap: 12px; } }
+.help-grid + .group-title { margin-top: 34px; }
+.hire { margin-top: 6px; padding-bottom: 38px; }
+.hire-label {
+  font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 12px;
+}
+.hire-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.hire-card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 18px 20px;
+  border-left: 3px solid var(--accent);
+}
+.hire-card h3 { margin: 0 0 6px; font-size: 17px; font-family: var(--sans); font-weight: 600; letter-spacing: 0; }
+.hire-card p { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+.lang-ar .hire-card { border-left: 1px solid var(--line); border-right: 3px solid var(--accent); }
+.lang-ar .hire-label { letter-spacing: 0; }
+@media (max-width: 640px) {
+  .hire-grid { grid-template-columns: 1fr; gap: 10px; }
+  .hire-card { padding: 14px 16px; }
+  .hire-card h3 { font-size: 16px; }
+  .hire-card p { font-size: 14px; }
+}
+.group-title + .help-grid { margin-top: 12px; }
+.lang-ar .links a::after { content: " \2196"; }
+@media (max-width: 720px) {
+  .header-actions .btn-small { display: none; }
+  .header-inner { gap: 10px; }
+}
